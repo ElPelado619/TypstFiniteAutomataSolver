@@ -1,0 +1,22 @@
+{
+    "type": "DFA",
+    "states": ["s0", "s1", "s2"],
+    "alphabet": ["a", "b"],
+    "transitions": {
+        "s0": {
+            "a": "s1",
+            "b": "s2"
+        },
+        "s1": {
+            "a": "s0",
+            "b": "s2"
+        },
+        "s2": {
+            "a": "s1",
+            "b": "s0"
+        }
+    },
+    "startState": "s0",
+    "acceptStates": ["s0"],
+    "string": "ab"
+}
